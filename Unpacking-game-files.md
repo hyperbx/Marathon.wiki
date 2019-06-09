@@ -1,0 +1,7 @@
+Sonic '06 stores files using a version of Nintendo's U8 archive format modified by SEGA to include ZLIB compression. Don't ask us why or how, it just seems that way. These files use the ARC extension and can be unpacked and viewed using Sonic '06 Toolkit. For more information on what these archives contain, please see [Sonic Retro's file speculation page](http://info.sonicretro.org/SCHG:Sonic_the_Hedgehog_(2006_game)#Directories).
+
+When making mods for Sonic '06, do note that distributing ARCs in their entirety may cause underlying issues between platforms. [Xenia](https://github.com/xenia-project/xenia) (the **experimental** Xbox 360 emulator) can most certainly provide inaccurate results when tested against real hardware, so you may want to ensure that your mod works correctly on real hardware before releasing for the targeted platform.
+
+If you're modding the PlayStation 3 version of the game, there are some differences you may want to look out for. Some ARCs have been shifted around in the PlayStation 3 version, compared to the Xbox 360 version and the folders stored inside the ARCs have been renamed from `xenon` to `ps3`.
+
+If you're looking to convert Xbox 360 files to PlayStation 3 (and vice-versa), ensure the correct files are included in the archives, as well as renaming the folders to their respective platforms.
