@@ -1,1 +1,10 @@
-Welcome to the Sonic '06 Toolkit wiki! There's not much to see here at the moment, but once most of the pages are ready, they'll be linked here for your convenience.
+Welcome to the Sonic '06 Toolkit wiki!
+
+ - Developers
+    - [Initialisation](Initialisation) - A brief introduction.
+    - [Debugging](Debugging) - Making use of Debug Mode.
+ - Editing files
+    - [Unpacking game files](Unpacking-game-files) - Information on ARC.
+    - [Sound modification](Sound-modification) - Information on ADX, AT3 and CSB.
+    - [Texture editing](Texture-editing) - Information on DDS.
+
