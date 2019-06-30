@@ -1,4 +1,4 @@
-Welcome to the Sonic '06 Toolkit wiki!
+Welcome to the Sonic '06 Toolkit wiki! This wiki is still a work-in-progress, so some information may be incomplete or may need additional work.
 
  - Developers
     - [Initialisation](Initialisation) - A brief introduction.
