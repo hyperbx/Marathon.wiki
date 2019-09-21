@@ -1,0 +1,1 @@
+All of the text for Sonic '06 is stored in `text.arc`. The MST files contain UTF-16 encoded null-terminated strings which can be decoded using MST Studio. Once decoded, you will be provided with an XML containing a list of strings from the MST - this text can easily be edited and re-imported using MST Studio.
