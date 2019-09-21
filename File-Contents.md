@@ -1,6 +1,6 @@
-The ARC files in Sonic '06 are split between two folders, these being win32/archives and xenon(or ps3 depending on the platform)/archives. This page gives a brief overview of what the arcs in these folders contain, based on the Xbox 360 version of the game. The PlayStation 3 version handles certain files (mostly stage ones) differently.
+The ARC files in Sonic '06 are split between two folders, these being `win32\archives\` and `xenon\archives\`/`ps3\archives\`. This page gives a brief overview of what the arcs in these folders contain, based on the Xbox 360 version of the game. The PlayStation 3 version handles certain files (mostly stage ones) differently.
 
-- win32/archives
+- `win32\archives\`
     - enemy_data.arc ~ Models, Textures and Animations for bosses.
     - event_data.arc ~ Stage and Object Models, Textures and Animations that are used in cutscenes.
     - particle_data.arc ~ Assets for the game's particle effects.
@@ -80,7 +80,7 @@ The ARC files in Sonic '06 are split between two folders, these being win32/arch
     - stage_wvo_a.arc ~ Models, Textures and Animations for the first Wave Ocean Area.
     - stage_wvo_b.arc ~ Models, Textures and Animations for the second Wave Ocean Area (the Mach Speed section).
     
-- xenon/archives
+- `xenon\archives\`
     - cache.arc ~ Assets relating to handling of the Framebuffer.
     - enemy.arc ~ Models, Textures and Animations for enemies.
     - event.arc ~ Text, Sound Archives and Scripts used in cutscenes.
