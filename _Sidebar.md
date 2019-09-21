@@ -8,3 +8,4 @@
 		- [File List](File-contents)
     - [Sound modification](Sound-modification)
     - [Texture editing](Texture-editing)
+    - [Text editing](Text-editing)
