@@ -1,4 +1,3 @@
-# Player scripting
 **Welcome to the player scripting section** - I'm sure you're here because you want to get into the 'meat and potatoes' of Sonic '06 hacking surely, but there's a lot to talk about here regarding what the scripts do and how to be precise with them. Let's get started with first unpacking `player.arc`.
 
 ## Functions
