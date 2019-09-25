@@ -5,7 +5,7 @@ Welcome to the Sonic '06 Toolkit wiki! This wiki is still a work-in-progress, so
     - [Debugging](Debugging) - Making use of Debug Mode.
  - Emulation
     - [Xenia](https://xenia.jp/)
-		- [Shadows aren't rendering!](Shadow-fix) - reversing the old guides...
+		- [Shadows aren't rendering!](Shadows-aren't-rendering!) - reversing the old guides...
  - Editing files
     - [Unpacking game files](Unpacking-game-files) - Information on ARC.
 		- [File List](File-contents) - Information on ARC contents.
