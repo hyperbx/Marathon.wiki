@@ -11,6 +11,4 @@
 		- [File List](File-contents)
     - [Sound modification](Sound-modification)
     - [Texture editing](Texture-editing)
-    - [Lua scripting](Lua-scripting)
-		- [Player scripting](Player-scripting)
     - [Text editing](Text-editing)
