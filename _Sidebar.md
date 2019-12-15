@@ -8,7 +8,8 @@
 		- [Shadows aren't rendering!](Shadows-aren't-rendering!)
  - Editing files
     - [Unpacking game files](Unpacking-game-files)
-		- [File List](File-contents)
+		- [File list](File-contents)
     - [Sound modification](Sound-modification)
+		- [Loop samples](Loop-samples)
     - [Texture editing](Texture-editing)
     - [Text editing](Text-editing)
