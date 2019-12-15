@@ -13,7 +13,7 @@
 * stg_csc_f: start - 572871; end - 5123911
 * stg_dtd_a: start - 498118; end - 10407751
 * stg_dtd_b: start - 994631; end - 7931719
-* stg_end_#: start - 2887; end - 2146119		# All tracks for End of the World share the same loop samples.
+* stg_end_#: start - 2887; end - 2146119 _# All tracks for End of the World share the same loop samples._
 * stg_flc_a: start - 812487; end - 8732487
 * stg_flc_b: start - 727367; end - 9367367
 * stg_kdv_a: start - 562759; end - 11134791
