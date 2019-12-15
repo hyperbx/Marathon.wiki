@@ -8,8 +8,9 @@ Welcome to the Sonic '06 Toolkit wiki! This wiki is still a work-in-progress, so
 		- [Shadows aren't rendering!](Shadows-aren't-rendering!) - reversing the old guides...
  - Editing files
     - [Unpacking game files](Unpacking-game-files) - information on ARC.
-		- [File List](File-contents) - information on ARC contents.
+		- [File list](File-contents) - information on ARC contents.
     - [Sound modification](Sound-modification) - information on ADX, AT3, CSB and XMA.
+		- [Loop samples](Loop-samples) - all loop samples for Sonic '06 soundtracks.
     - [Texture editing](Texture-editing) - information on DDS.
     - [Text editing](Text-editing) - information on MST.
 
