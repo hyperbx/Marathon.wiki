@@ -1,5 +1,0 @@
-If you've compiled the solution for Sonic '06 Toolkit and are in need to do some bug squashing, feel free to use the Debugger included. It's nothing special, in fact, it's included with all builds of Sonic '06 Toolkit. To access it; go to File, then Preferences and then under the Themes menu, right-click the separator line.
-
-The Debugger is updated periodically throughout development if a new global variable is added or if a new setting is implemented. If you think this is bad practice, feel free to throw all hate towards Hyper for making your life easier when debugging silly errors.
-
-The Global tab contains all global variables stored in [`Tools.cs` under the Global class](https://github.com/HyperPolygon64/Sonic-06-Toolkit/blob/master/Sonic%20'06%20Toolkit/Tools.cs#L894) and the Settings tab contains all settings saved by the user. The Debug tab has several controls which allow you to simulate any processes Sonic '06 Toolkit goes through, mainly to test if they're in working order.
