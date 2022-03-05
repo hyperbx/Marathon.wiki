@@ -46,7 +46,7 @@ dotnet publish /p:Configuration=Release /p:PublishProfile=linux-x64
 dotnet publish /p:Configuration=Release /p:PublishProfile=osx-x64
 ```
 
-The compiled binaries will be located in `./bin/$Configuration/net-6.0/$PublishProfile/` for their respective platforms.
+The compiled binaries will be located in `./bin/$Configuration/net-6.0/$PublishProfile/` for their respective platforms. See `./bin/Publish/$PublishProfile/` for more shippable builds.
 
 # macOS
 
