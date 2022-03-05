@@ -28,22 +28,22 @@ Available configurations;
 
 ### Windows (x86)
 ```
-dotnet publish /p:Configuration=Release /p:PublishProfile="Windows (x86)"
+dotnet publish /p:Configuration=Release /p:PublishProfile=win-x86
 ```
 
 ### Windows (x64)
 ```
-dotnet publish /p:Configuration=Release /p:PublishProfile="Windows (x64)"
+dotnet publish /p:Configuration=Release /p:PublishProfile=win-x64
 ```
 
 ### Linux
 ```
-dotnet publish /p:Configuration=Release /p:PublishProfile=Linux
+dotnet publish /p:Configuration=Release /p:PublishProfile=linux-x64
 ```
 
 ### macOS
 ```
-dotnet publish /p:Configuration=Release /p:PublishProfile=macOS
+dotnet publish /p:Configuration=Release /p:PublishProfile=osx-x64
 ```
 
 The compiled binaries will be located in `./bin/$Configuration/net-6.0/$PublishProfile/` for their respective platforms.
