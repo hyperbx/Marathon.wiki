@@ -1,0 +1,57 @@
+
+# Windows
+
+### Pre-requisites
+- Windows 10 (x64) version 1909 or later
+- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
+- .NET 6.0 runtime and SDK *(this can be retrieved via Visual Studio Installer)*
+
+## Visual Studio
+1. Clone Marathon.
+```
+git clone https://github.com/Big-Endian-32/Marathon.git
+```
+2. Open `Marathon.sln` in Visual Studio 2022.
+3. Build or publish for the necessary configuration.
+
+# Linux
+
+### Pre-requisites
+- [.NET 6.0 SDK](https://docs.microsoft.com/dotnet/core/install/linux?WT.mc_id=dotnet-35129-website)
+
+## Command Line
+Run any of the following commands from the root of the solution.
+
+Available configurations;
+- Debug
+- Release
+
+### Windows (x86)
+```
+dotnet publish /p:Configuration=Release /p:PublishProfile="Windows (x86)"
+```
+
+### Windows (x64)
+```
+dotnet publish /p:Configuration=Release /p:PublishProfile="Windows (x64)"
+```
+
+### Linux
+```
+dotnet publish /p:Configuration=Release /p:PublishProfile=Linux
+```
+
+### macOS
+```
+dotnet publish /p:Configuration=Release /p:PublishProfile=macOS
+```
+
+The compiled binaries will be located in `./bin/$Configuration/net-6.0/$PublishProfile/` for their respective platforms.
+
+# macOS
+
+### Pre-requisites
+- [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.200-macos-x64-installer)
+
+## Command Line
+See the Command Line section under Linux.
