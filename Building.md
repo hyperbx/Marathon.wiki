@@ -4,7 +4,7 @@
 ### Pre-requisites
 - Windows 10 (x64) version 1909 or later
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
-- .NET 6.0 SDK *(this can be retrieved via Visual Studio Installer)*
+- [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.200-windows-x64-installer) *(this can be retrieved via Visual Studio Installer)*
 
 ## Visual Studio
 1. Clone Marathon.
