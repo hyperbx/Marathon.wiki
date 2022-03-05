@@ -54,4 +54,4 @@ The compiled binaries will be located in `./bin/$Configuration/net-6.0/$PublishP
 - [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.200-macos-x64-installer)
 
 ## Command Line
-See the Command Line section under Linux.
+See the [Command Line](https://github.com/Big-Endian-32/Marathon/wiki/Building#command-line) section under Linux.
