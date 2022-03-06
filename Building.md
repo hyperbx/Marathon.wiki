@@ -4,7 +4,7 @@
 ### Pre-requisites
 - Windows 10 (x64) version 1909 or later
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
-- [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.200-windows-x64-installer) *(this can be retrieved via Visual Studio Installer)*
+- [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/thank-you/sdk-6.0.200-windows-x64-installer) *(this can be retrieved via Visual Studio Installer)*
 
 ## Visual Studio
 1. Clone Marathon.
@@ -17,7 +17,7 @@ git clone https://github.com/Big-Endian-32/Marathon.git
 # Linux
 
 ### Pre-requisites
-- [.NET 6.0 SDK](https://docs.microsoft.com/dotnet/core/install/linux?WT.mc_id=dotnet-35129-website)
+- [.NET 6.0 SDK](https://docs.microsoft.com/dotnet/core/install/linux)
 
 ## Command Line
 Run any of the following commands from the root of the solution.
@@ -51,7 +51,7 @@ The compiled binaries will be located in `./bin/$Configuration/net-6.0/$PublishP
 # macOS
 
 ### Pre-requisites
-- [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.200-macos-x64-installer)
+- [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/thank-you/sdk-6.0.200-macos-x64-installer)
 
 ## Command Line
 See the [Command Line](https://github.com/Big-Endian-32/Marathon/wiki/Building#command-line) section under Linux.
