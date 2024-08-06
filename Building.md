@@ -1,7 +1,7 @@
 
 # Windows
 
-### Pre-requisites
+### Prerequisites
 - Windows 10 (x64) version 1909 or later
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) *(this can be retrieved via Visual Studio Installer)*
@@ -16,7 +16,7 @@ git clone https://github.com/Big-Endian-32/Marathon.git
 
 # Linux
 
-### Pre-requisites
+### Prerequisites
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
 ## Command Line
@@ -50,7 +50,7 @@ The compiled binaries will be located in `./bin/$Configuration/net-6.0/$PublishP
 
 # macOS
 
-### Pre-requisites
+### Prerequisites
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
 ## Command Line
